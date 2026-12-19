@@ -1,0 +1,20 @@
+{
+  "name": "rich_pyfiglet",
+  "package": "rich-pyfiglet",
+  "version": "1.0.0",
+  "title": "مكتبة rich_pyfiglet للغة APL",
+  "description": "مكتبة rich_pyfiglet للغة APL. كلمات عربية للغة APL تلف حزمة rich_pyfiglet.",
+  "entry": "rich_pyfiglet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rich-pyfiglet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rich_pyfiglet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rich_pyfiglet"
+}
